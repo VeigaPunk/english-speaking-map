@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://veigapunk.github.io/english-speaking-map/sitemap.xml
